@@ -10,7 +10,6 @@
     "module": "nodenext",
     "target": "esnext",
     "types": [],
-    "outDir": "dist",
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
@@ -38,7 +37,7 @@
     "jsx": "react-jsx",
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
-    "noUncheckedSideEffectImports": true,
+    // "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true
   }

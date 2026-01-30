@@ -1,4 +1,8 @@
 {
   // Visit https://aka.ms/tsconfig to read more about this file
-  "extends": "../../tsconfig.base.json"
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist"
+  }
 }
