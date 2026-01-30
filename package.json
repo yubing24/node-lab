@@ -1,0 +1,19 @@
+{
+  "name": "node-lab",
+  "version": "1.0.0",
+  "description": "Node.js experiments",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Yubing Hou <houyubing24@gmail.com>",
+  "license": "ISC",
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ]
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
